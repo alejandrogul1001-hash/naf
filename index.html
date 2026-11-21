@@ -7,7 +7,7 @@
 <meta name="description" content="Núcleo de Apoyo Contable y Fiscal (NAF) de la ESPOCH: orientación tributaria gratuita y enlaces oficiales del SRI.">
 <meta property="og:title" content="NAF · Núcleo de Apoyo Contable y Fiscal">
 <meta property="og:description" content="Orientación tributaria gratuita en la ESPOCH. Fomentando la cultura tributaria.">
-<meta property="og:image" content="logo_naf.png">
+<meta property="og:image" content="https://alejandrogul1001-hash.github.io/naf/img/equipo3.jpg">
 <link rel="icon" href="logo_naf.png">
 <style>
 :root{--azul:#0105A1;--azul2:#1b36c6;--rojo:#CA070E;--oro:#FFD84D;--tinta:#0b0e2c;--gris:#5b6078;--fondo:#f3f5ff;--card:#ffffff;--borde:#dfe3f5}
@@ -24,25 +24,35 @@ h1 span{color:var(--oro)}
 .lead{font-size:18px;opacity:.92;margin:0 0 6px}
 .tag{display:inline-block;background:var(--rojo);color:#fff;font-weight:800;letter-spacing:2px;font-size:12px;padding:6px 12px;border-radius:6px}
 main{margin-top:-28px;position:relative}
-section{background:var(--card);border:1px solid var(--borde);border-radius:20px;padding:22px;margin-bottom:18px;box-shadow:0 10px 30px rgba(1,5,161,.07)}
+section{background:var(--card);border:1px solid var(--borde);border-radius:22px;padding:22px;margin-bottom:20px;box-shadow:0 1px 2px rgba(1,5,161,.06),0 8px 20px rgba(1,5,161,.08),0 24px 48px -12px rgba(1,5,161,.18)}
+.hero-foto{position:relative;margin:26px 0 0;border-radius:24px;overflow:hidden;border:4px solid #fff;box-shadow:0 20px 50px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.15)}
+.hero-foto img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.hero-foto figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(1,5,60,.85));font-weight:700;font-size:15px}
+.galeria{display:grid;grid-template-columns:1fr;gap:12px}
+.galeria figure{margin:0;border-radius:18px;overflow:hidden;position:relative;box-shadow:0 10px 24px rgba(1,5,161,.22);background:#dfe3f5}
+.galeria img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;transition:transform .4s}
+.galeria figure:hover img{transform:scale(1.04)}
+.galeria figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;color:#fff;font-size:13px;font-weight:700;background:linear-gradient(transparent,rgba(1,5,60,.8))}
+@media (min-width:560px){.galeria{grid-template-columns:2fr 1fr}.galeria figure.alta img{aspect-ratio:auto}}
 h2{margin:0 0 12px;font-size:22px;color:var(--azul);display:flex;align-items:center;gap:10px}
-h2 .n{flex:none;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--azul);color:#fff;font-size:16px}
+h2 .n{flex:none;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--azul2),var(--azul));box-shadow:0 4px 10px rgba(1,5,161,.3);color:#fff;font-size:16px}
 ul.check{list-style:none;padding:0;margin:0;display:grid;gap:10px}
 ul.check li{display:flex;gap:12px;align-items:flex-start}
 ul.check li::before{content:"✓";flex:none;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#34c56b;color:#fff;font-weight:900;font-size:14px;margin-top:1px}
 .btn{display:flex;align-items:center;gap:14px;text-decoration:none;font-weight:800;border-radius:16px;padding:16px 18px;margin-top:6px}
-.btn.fb{background:#1877F2;color:#fff}
+.btn.fb{background:#1877F2;color:#fff;box-shadow:0 10px 24px rgba(24,119,242,.35);transition:transform .15s,box-shadow .15s}
+.btn.fb:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(24,119,242,.45)}
 .btn .ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.18);font-size:22px}
 .btn small{display:block;font-weight:600;opacity:.85}
 .grid{display:grid;grid-template-columns:1fr;gap:10px}
 @media (min-width:560px){.grid{grid-template-columns:1fr 1fr}}
-.link{display:flex;gap:12px;align-items:center;text-decoration:none;border:1px solid var(--borde);border-radius:14px;padding:13px 14px;background:#fafbff;transition:border-color .15s,transform .15s}
-.link:hover,.link:focus-visible{border-color:var(--azul2);transform:translateY(-1px)}
-.link .e{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--azul);color:#fff;font-size:19px}
+.link{display:flex;gap:12px;align-items:center;text-decoration:none;border:1px solid var(--borde);border-radius:14px;padding:13px 14px;background:#fafbff;transition:border-color .15s,transform .15s,box-shadow .15s;box-shadow:0 2px 6px rgba(1,5,161,.06)}
+.link:hover,.link:focus-visible{border-color:var(--azul2);transform:translateY(-2px);box-shadow:0 10px 22px rgba(1,5,161,.14)}
+.link .e{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--azul2),var(--azul));box-shadow:0 4px 10px rgba(1,5,161,.3);color:#fff;font-size:19px}
 .link b{display:block;color:var(--azul);line-height:1.2}
 .link small{color:var(--gris)}
 .place{display:flex;gap:14px;align-items:flex-start}
-.place .pin{flex:none;width:44px;height:44px;border-radius:50%;background:var(--rojo);color:#fff;display:grid;place-items:center;font-size:22px}
+.place .pin{flex:none;width:44px;height:44px;border-radius:50%;background:var(--rojo);box-shadow:0 6px 14px rgba(202,7,14,.35);color:#fff;display:grid;place-items:center;font-size:22px}
 .soon{border:2px dashed var(--oro);background:#fffbea}
 .soon p{margin:0}
 .muted{color:var(--gris);font-size:14px}
@@ -57,6 +67,7 @@ footer strong{color:var(--azul)}
     <h1>Fomentando la <span>cultura tributaria</span></h1>
     <p class="lead">Núcleo de Apoyo Contable y Fiscal · ESPOCH</p>
     <span class="tag">ORIENTACIÓN GRATUITA</span>
+    <figure class="hero-foto"><img src="img/equipo3.jpg" alt="Estudiantes del NAF con el marco «Fortalecemos la cultura tributaria» junto a la carpa de la ESPOCH" width="1400" height="1050"><figcaption>Docentes y estudiantes del NAF, listos para orientarte</figcaption></figure>
   </div>
 </header>
 
@@ -72,8 +83,17 @@ footer strong{color:var(--azul)}
     </ul>
   </section>
 
+  <section id="equipo">
+    <h2><span class="n">2</span>Nuestro equipo</h2>
+    <p class="muted" style="margin-top:0">Así nos encuentras en las ferias y actividades del NAF.</p>
+    <div class="galeria">
+      <figure><img src="img/equipo1.jpg" alt="Equipo del NAF junto a la carpa de la ESPOCH y la ruleta tributaria" loading="lazy" width="1400" height="1050"><figcaption>Nuestro punto de orientación</figcaption></figure>
+      <figure class="alta"><img src="img/equipo2.jpg" alt="Estudiantes del NAF y un docente con el marco del NAF" loading="lazy" width="1050" height="1400"><figcaption>Fortalecemos la cultura tributaria</figcaption></figure>
+    </div>
+  </section>
+
   <section id="ubicacion">
-    <h2><span class="n">2</span>¿Dónde estamos?</h2>
+    <h2><span class="n">3</span>¿Dónde estamos?</h2>
     <div class="place">
       <div class="pin" aria-hidden="true">📍</div>
       <div>
@@ -84,7 +104,7 @@ footer strong{color:var(--azul)}
   </section>
 
   <section id="redes">
-    <h2><span class="n">3</span>Síguenos</h2>
+    <h2><span class="n">4</span>Síguenos</h2>
     <a class="btn fb" href="https://www.facebook.com/profile.php?id=61561442310077" target="_blank" rel="noopener">
       <span class="ic" aria-hidden="true">f</span>
       <span>NAF en Facebook<small>Novedades y avisos del NAF</small></span>
@@ -92,7 +112,7 @@ footer strong{color:var(--azul)}
   </section>
 
   <section id="sri">
-    <h2><span class="n">4</span>Información oficial del SRI</h2>
+    <h2><span class="n">5</span>Información oficial del SRI</h2>
     <p class="muted" style="margin-top:0">Enlaces directos a la página del Servicio de Rentas Internas.</p>
     <div class="grid">
       <a class="link" href="https://www.sri.gob.ec/que-es-el-sri" target="_blank" rel="noopener"><span class="e">🏛️</span><span><b>¿Qué es el SRI?</b><small>Quiénes son y qué hacen</small></span></a>
