@@ -9,140 +9,167 @@
 <meta property="og:description" content="Orientación tributaria gratuita en la ESPOCH. Fomentando la cultura tributaria.">
 <meta property="og:image" content="https://alejandrogul1001-hash.github.io/naf/img/equipo3.jpg">
 <link rel="icon" href="logo_naf.png">
+<meta name="theme-color" content="#0105A1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap">
 <style>
-:root{--azul:#0105A1;--azul2:#1b36c6;--rojo:#CA070E;--oro:#FFD84D;--tinta:#0b0e2c;--gris:#5b6078;--fondo:#f3f5ff;--card:#ffffff;--borde:#dfe3f5}
+:root{--azul:#0105A1;--noche:#030550;--rojo:#CA070E;--oro:#FFD84D;--tinta:#0b0e2c;--gris:#474d70;--cielo:#eef1ff;--linea:#d9def5;
+ --titulo:"Bricolage Grotesque",system-ui,sans-serif;--texto:"Figtree",system-ui,sans-serif}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--fondo);color:var(--tinta);line-height:1.5}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.55 var(--texto);background:#fff;color:var(--tinta);-webkit-font-smoothing:antialiased}
+::selection{background:var(--oro);color:var(--noche)}
 a{color:inherit}
-.wrap{max-width:760px;margin:0 auto;padding:0 16px}
-header{background:radial-gradient(120% 90% at 20% 0%,#2d5bff 0%,var(--azul) 45%,#02031c 100%);color:#fff;padding:28px 0 56px;position:relative;overflow:hidden}
-header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,var(--rojo) 0 33%,var(--oro) 33% 66%,var(--rojo) 66%)}
-.logo{background:#fff;border-radius:22px;padding:14px 18px;max-width:300px;box-shadow:0 0 50px rgba(60,110,255,.6)}
-.logo img{display:block;width:100%;height:auto}
-h1{font-size:clamp(28px,7vw,44px);line-height:1.08;margin:22px 0 8px}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+main a:focus-visible{outline-color:var(--azul)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,h3{font-family:var(--titulo);text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,11vw,72px);line-height:.98;letter-spacing:-.025em;font-weight:800}
 h1 span{color:var(--oro)}
-.lead{font-size:18px;opacity:.92;margin:0 0 6px}
-.tag{display:inline-block;background:var(--rojo);color:#fff;font-weight:800;letter-spacing:2px;font-size:12px;padding:6px 12px;border-radius:6px}
-main{margin-top:-28px;position:relative}
-section{background:var(--card);border:1px solid var(--borde);border-radius:22px;padding:22px;margin-bottom:20px;box-shadow:0 1px 2px rgba(1,5,161,.06),0 8px 20px rgba(1,5,161,.08),0 24px 48px -12px rgba(1,5,161,.18)}
-.hero-foto{position:relative;margin:26px 0 0;border-radius:24px;overflow:hidden;border:4px solid #fff;box-shadow:0 20px 50px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.15)}
-.hero-foto img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-.hero-foto figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(1,5,60,.85));font-weight:700;font-size:15px}
-.galeria{display:grid;grid-template-columns:1fr;gap:12px}
-.galeria figure{margin:0;border-radius:18px;overflow:hidden;position:relative;box-shadow:0 10px 24px rgba(1,5,161,.22);background:#dfe3f5}
-.galeria img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;transition:transform .4s}
-.galeria figure:hover img{transform:scale(1.04)}
-.galeria figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;color:#fff;font-size:13px;font-weight:700;background:linear-gradient(transparent,rgba(1,5,60,.8))}
-@media (min-width:560px){.galeria{grid-template-columns:2fr 1fr}.galeria figure.alta img{aspect-ratio:auto}}
-h2{margin:0 0 12px;font-size:22px;color:var(--azul);display:flex;align-items:center;gap:10px}
-h2 .n{flex:none;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--azul2),var(--azul));box-shadow:0 4px 10px rgba(1,5,161,.3);color:#fff;font-size:16px}
-ul.check{list-style:none;padding:0;margin:0;display:grid;gap:10px}
-ul.check li{display:flex;gap:12px;align-items:flex-start}
-ul.check li::before{content:"✓";flex:none;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#34c56b;color:#fff;font-weight:900;font-size:14px;margin-top:1px}
-.btn{display:flex;align-items:center;gap:14px;text-decoration:none;font-weight:800;border-radius:16px;padding:16px 18px;margin-top:6px}
-.btn.fb{background:#1877F2;color:#fff;box-shadow:0 10px 24px rgba(24,119,242,.35);transition:transform .15s,box-shadow .15s}
-.btn.fb:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(24,119,242,.45)}
-.btn .ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.18);font-size:22px}
-.btn small{display:block;font-weight:600;opacity:.85}
-.btn.cal{max-width:380px;margin:22px auto 0;text-align:left;background:linear-gradient(135deg,#FFE07A,var(--oro));color:#1a1a2e;font-size:19px;box-shadow:0 12px 28px rgba(0,0,0,.35),0 0 0 3px rgba(255,255,255,.25);transition:transform .15s,box-shadow .15s}
-.btn.cal:hover,.btn.cal:focus-visible{transform:translateY(-2px);box-shadow:0 16px 34px rgba(0,0,0,.45),0 0 0 3px #fff}
-.btn.cal .ic{background:rgba(255,255,255,.55)}
-.grid{display:grid;grid-template-columns:1fr;gap:10px}
-@media (min-width:560px){.grid{grid-template-columns:1fr 1fr}}
-.link{display:flex;gap:12px;align-items:center;text-decoration:none;border:1px solid var(--borde);border-radius:14px;padding:13px 14px;background:#fafbff;transition:border-color .15s,transform .15s,box-shadow .15s;box-shadow:0 2px 6px rgba(1,5,161,.06)}
-.link:hover,.link:focus-visible{border-color:var(--azul2);transform:translateY(-2px);box-shadow:0 10px 22px rgba(1,5,161,.14)}
-.link .e{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--azul2),var(--azul));box-shadow:0 4px 10px rgba(1,5,161,.3);color:#fff;font-size:19px}
-.link b{display:block;color:var(--azul);line-height:1.2}
-.link small{color:var(--gris)}
-.place{display:flex;gap:14px;align-items:flex-start}
-.place .pin{flex:none;width:44px;height:44px;border-radius:50%;background:var(--rojo);box-shadow:0 6px 14px rgba(202,7,14,.35);color:#fff;display:grid;place-items:center;font-size:22px}
-.soon{border:2px dashed var(--oro);background:#fffbea}
-.soon p{margin:0}
-.muted{color:var(--gris);font-size:14px}
-footer{text-align:center;padding:10px 16px 36px;color:var(--gris);font-size:13px}
-footer strong{color:var(--azul)}
+h2{font-size:clamp(28px,6.5vw,40px);line-height:1.08;letter-spacing:-.02em;color:var(--azul);margin-bottom:14px}
+
+header{background:radial-gradient(90% 60% at 85% 0%,#2342d6 0%,transparent 70%),linear-gradient(175deg,var(--azul),var(--noche));color:#fff;padding:20px 0 0}
+.marca{display:inline-block;background:#fff;border-radius:14px;padding:6px 10px;width:150px}
+.marca img{display:block;width:100%;height:auto}
+.hero{display:grid;gap:28px;padding:30px 0 36px;align-items:center}
+.lead{font-size:19px;color:#d6dcff;margin:16px 0 24px;max-width:34ch}
+.lead strong{color:#fff}
+.acciones{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:430px}
+.boton{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 16px;border-radius:14px;font-weight:700;text-decoration:none;transition:transform .2s cubic-bezier(.16,1,.3,1),background-color .2s,box-shadow .2s}
+.boton:hover{transform:translateY(-2px)}
+.boton.oro{grid-column:1/-1;min-height:62px;font-size:20px;background:var(--oro);color:var(--noche);box-shadow:0 14px 30px -12px rgba(0,0,0,.6)}
+.boton.oro .i{fill:currentColor}
+.boton.borde{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.boton.borde:hover{background:rgba(255,255,255,.12)}
+.foto{margin:0}
+.foto img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:18px;box-shadow:0 30px 60px -24px rgba(0,0,0,.7)}
+.foto figcaption{font-size:14px;color:#c3cbfa;margin-top:10px}
+.franja{height:8px;background:linear-gradient(90deg,var(--rojo) 0 33%,var(--oro) 33% 66%,var(--rojo) 66%)}
+
+section{padding:56px 0}
+section.tono{background:var(--cielo)}
+.dos{display:grid;gap:24px}
+.dos p{margin:0;color:var(--gris);max-width:46ch}
+.dos p strong{color:var(--tinta)}
+.ayudas{list-style:none;margin:0;padding:0}
+.ayudas li{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--linea);font-weight:600}
+.ayudas li:first-child{border-top:0;padding-top:0}
+.ayudas .i{color:var(--rojo);stroke-width:3;margin-top:2px}
+.galeria{display:grid;grid-template-columns:3fr 2fr;gap:10px;margin-top:24px}
+.galeria figure{margin:0;display:flex;flex-direction:column;gap:8px}
+.galeria img{display:block;width:100%;height:100%;min-height:0;flex:1;object-fit:cover;border-radius:14px}
+.galeria figcaption{font-size:14px;color:var(--gris)}
+.sub{color:var(--gris);margin:0}
+
+.lugar{background:var(--azul);color:#fff}
+.lugar h2{color:#fff}
+.lugar p{margin:0 0 22px;color:#d6dcff;max-width:44ch}
+.lugar p strong{display:block;color:#fff;font-size:22px;font-family:var(--titulo)}
+.lugar .acciones{grid-template-columns:1fr}
+
+.grupos{display:grid;gap:30px;margin-top:28px}
+h3{font-size:19px;padding-bottom:8px;border-bottom:3px solid var(--azul)}
+.links{list-style:none;margin:0;padding:0}
+.links li{border-bottom:1px solid var(--linea)}
+.links a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 4px;text-decoration:none;min-height:64px}
+.links b{display:block;line-height:1.25}
+.links small{display:block;color:var(--gris);font-size:14px;line-height:1.35}
+.links .i{color:var(--azul);transition:transform .2s cubic-bezier(.16,1,.3,1)}
+.links a:hover b{color:var(--azul);text-decoration:underline;text-underline-offset:3px}
+.links a:hover .i{transform:translate(3px,-3px)}
+
+.pronto{background:var(--oro);color:var(--noche);padding:34px 0}
+.pronto h2{color:var(--noche);font-size:26px;margin-bottom:6px}
+.pronto p{margin:0;max-width:52ch}
+footer{background:var(--noche);color:#c3cbfa;padding:30px 0 40px;font-size:14px}
+footer strong{color:#fff}
+
+@media (min-width:760px){
+ .hero{grid-template-columns:1fr 1fr;gap:48px;padding:44px 0 64px}
+ .dos{grid-template-columns:1fr 1fr;gap:56px}
+ .grupos{grid-template-columns:repeat(3,1fr)}
+ .galeria img{max-height:420px}
+}
+@media (prefers-reduced-motion:no-preference){
+ .foto img{animation:abrir .9s cubic-bezier(.16,1,.3,1) both}
+ @keyframes abrir{from{clip-path:inset(12% 8% round 18px);transform:scale(1.04)}to{clip-path:inset(0 round 18px);transform:none}}
+}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <div class="logo"><img src="logo_naf.png" alt="Logo del NAF, Núcleo de Apoyo Contable y Fiscal" width="880" height="500"></div>
-    <h1>Fomentando la <span>cultura tributaria</span></h1>
-    <p class="lead">Núcleo de Apoyo Contable y Fiscal · ESPOCH</p>
-    <span class="tag">ORIENTACIÓN GRATUITA</span>
-    <a class="btn cal" href="https://forms.cloud.microsoft/r/uCn4dbpe2C?origin=lprLink" target="_blank" rel="noopener"><span class="ic">⭐</span><span>Califícanos<small>Cuéntanos cómo te atendimos</small></span></a>
-    <figure class="hero-foto"><img src="img/equipo3.jpg" alt="Estudiantes del NAF con el marco «Fortalecemos la cultura tributaria» junto a la carpa de la ESPOCH" width="1400" height="1050"><figcaption>Docentes y estudiantes del NAF, listos para orientarte</figcaption></figure>
+    <div class="marca"><img src="logo_naf.png" alt="Logo del NAF, Núcleo de Apoyo Contable y Fiscal" width="880" height="500"></div>
+    <div class="hero">
+      <div>
+        <h1>Fomentando la <span>cultura tributaria</span></h1>
+        <p class="lead">Núcleo de Apoyo Contable y Fiscal · ESPOCH. <strong>Orientación gratuita.</strong></p>
+        <nav class="acciones" aria-label="Accesos rápidos">
+          <a class="boton oro" href="https://forms.cloud.microsoft/r/uCn4dbpe2C?origin=lprLink" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"/></svg>Califícanos</a>
+          <a class="boton borde" href="#ubicacion"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.6-7-11.2A7 7 0 0 1 19 9.8C19 15.4 12 21 12 21z"/><circle cx="12" cy="10" r="2.6"/></svg>Cómo llegar</a>
+          <a class="boton borde" href="https://www.facebook.com/profile.php?id=61561442310077" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 8.5H17V5h-2.8C11.7 5 10.5 6.6 10.5 9v2H8v3.4h2.5V21H14v-6.6h2.6l.5-3.4H14V9.3c0-.5.2-.8.5-.8z" fill="currentColor" stroke="none"/></svg>Facebook</a>
+        </nav>
+      </div>
+      <figure class="foto"><img src="img/equipo3.jpg" alt="Estudiantes del NAF con el marco «Fortalecemos la cultura tributaria» junto a la carpa de la ESPOCH" width="1400" height="1050"><figcaption>Docentes y estudiantes del NAF, listos para orientarte</figcaption></figure>
+    </div>
   </div>
+  <div class="franja"></div>
 </header>
 
-<main class="wrap">
+<main>
   <section id="naf">
-    <h2><span class="n">1</span>¿En qué te ayuda el NAF?</h2>
-    <p>Si tienes un negocio o un emprendimiento y los impuestos te parecen complicados, en el NAF te orientamos <strong>totalmente gratis</strong>.</p>
-    <ul class="check">
-      <li>Docentes y estudiantes preparados te acompañan.</li>
-      <li>Te explicamos todo de forma sencilla, sin jerga complicada.</li>
-      <li>Te guiamos con tu RUC, la emisión de facturas y tus declaraciones.</li>
-      <li>Te ayudamos a entender las notificaciones del SRI.</li>
-    </ul>
-  </section>
-
-  <section id="equipo">
-    <h2><span class="n">2</span>Nuestro equipo</h2>
-    <p class="muted" style="margin-top:0">Así nos encuentras en las ferias y actividades del NAF.</p>
-    <div class="galeria">
-      <figure><img src="img/equipo1.jpg" alt="Equipo del NAF junto a la carpa de la ESPOCH y la ruleta tributaria" loading="lazy" width="1400" height="1050"><figcaption>Nuestro punto de orientación</figcaption></figure>
-      <figure class="alta"><img src="img/equipo2.jpg" alt="Estudiantes del NAF y un docente con el marco del NAF" loading="lazy" width="1050" height="1400"><figcaption>Fortalecemos la cultura tributaria</figcaption></figure>
+    <div class="wrap dos">
+      <div>
+        <h2>¿En qué te ayuda el NAF?</h2>
+        <p>Si tienes un negocio o un emprendimiento y los impuestos te parecen complicados, en el NAF te orientamos <strong>totalmente gratis</strong>.</p>
+      </div>
+      <ul class="ayudas">
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Docentes y estudiantes preparados te acompañan.</li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Te explicamos todo de forma sencilla, sin jerga complicada.</li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Te guiamos con tu RUC, la emisión de facturas y tus declaraciones.</li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Te ayudamos a entender las notificaciones del SRI.</li>
+      </ul>
     </div>
   </section>
 
-  <section id="ubicacion">
-    <h2><span class="n">3</span>¿Dónde estamos?</h2>
-    <div class="place">
-      <div class="pin" aria-hidden="true">📍</div>
-      <div>
-        <p style="margin:0"><strong>ESPOCH, Riobamba</strong><br>Facultad de Administración de Empresas (FADE)<br>Edificio azul de Contabilidad y Auditoría, planta baja, a la derecha al entrar.</p>
-        <p class="muted" style="margin:8px 0 0"><a href="https://www.google.com/maps/search/?api=1&amp;query=ESPOCH+Riobamba">Ver la ESPOCH en el mapa</a></p>
+  <section class="tono" id="equipo">
+    <div class="wrap">
+      <h2>Nuestro equipo</h2>
+      <p class="sub">Así nos encuentras en las ferias y actividades del NAF.</p>
+      <div class="galeria">
+        <figure><img src="img/equipo1.jpg" alt="Equipo del NAF junto a la carpa de la ESPOCH y la ruleta tributaria" loading="lazy" width="1400" height="1050"><figcaption>Nuestro punto de orientación</figcaption></figure>
+        <figure><img src="img/equipo2.jpg" alt="Estudiantes del NAF y un docente con el marco del NAF" loading="lazy" width="1050" height="1400"><figcaption>Fortalecemos la cultura tributaria</figcaption></figure>
       </div>
     </div>
   </section>
 
-  <section id="redes">
-    <h2><span class="n">4</span>Síguenos</h2>
-    <a class="btn fb" href="https://www.facebook.com/profile.php?id=61561442310077" target="_blank" rel="noopener">
-      <span class="ic" aria-hidden="true">f</span>
-      <span>NAF en Facebook<small>Novedades y avisos del NAF</small></span>
-    </a>
-  </section>
-
-  <section id="sri">
-    <h2><span class="n">5</span>Información oficial del SRI</h2>
-    <p class="muted" style="margin-top:0">Enlaces directos a la página del Servicio de Rentas Internas.</p>
-    <div class="grid">
-      <a class="link" href="https://www.sri.gob.ec/que-es-el-sri" target="_blank" rel="noopener"><span class="e">🏛️</span><span><b>¿Qué es el SRI?</b><small>Quiénes son y qué hacen</small></span></a>
-      <a class="link" href="https://www.sri.gob.ec/declaracion-de-impuestos-2017" target="_blank" rel="noopener"><span class="e">📝</span><span><b>¿Cómo declaro mis impuestos?</b><small>Paso a paso</small></span></a>
-      <a class="link" href="https://www.sri.gob.ec/impuesto-renta" target="_blank" rel="noopener"><span class="e">💼</span><span><b>Impuesto a la Renta</b><small>Qué es y quién lo paga</small></span></a>
-      <a class="link" href="https://www.sri.gob.ec/impuesto-al-valor-agregado-iva" target="_blank" rel="noopener"><span class="e">🧾</span><span><b>IVA</b><small>Impuesto al Valor Agregado</small></span></a>
-      <a class="link" href="https://www.sri.gob.ec/registro-unico-de-contribuyentes-ruc" target="_blank" rel="noopener"><span class="e">🪪</span><span><b>RUC</b><small>Registro Único de Contribuyentes</small></span></a>
-      <a class="link" href="https://www.sri.gob.ec/rimpe" target="_blank" rel="noopener"><span class="e">🛒</span><span><b>RIMPE</b><small>Régimen para emprendedores y negocios populares</small></span></a>
-      <a class="link" href="https://www.sri.gob.ec/facturacion-electronica" target="_blank" rel="noopener"><span class="e">💻</span><span><b>Facturación electrónica</b><small>Cómo emitir facturas</small></span></a>
-      <a class="link" href="https://facturadorsri.sri.gob.ec/portal-facturadorsri-internet/pages/inicio.html" target="_blank" rel="noopener"><span class="e">🧮</span><span><b>Facturador gratuito del SRI</b><small>Emite tus facturas en línea</small></span></a>
-      <a class="link" href="https://www.sri.gob.ec/calendario-responsabilidades-tributarias" target="_blank" rel="noopener"><span class="e">📅</span><span><b>Calendario tributario</b><small>Fechas para declarar</small></span></a>
-      <a class="link" href="https://www.sri.gob.ec/devoluciones-y-reintegro" target="_blank" rel="noopener"><span class="e">💵</span><span><b>Devoluciones</b><small>Devoluciones y reintegro</small></span></a>
-      <a class="link" href="https://www.sri.gob.ec/quiero-capacitarme" target="_blank" rel="noopener"><span class="e">🎓</span><span><b>Capacitaciones del SRI</b><small>Cursos y talleres</small></span></a>
-      <a class="link" href="https://srienlinea.sri.gob.ec/sri-en-linea/inicio/NAT" target="_blank" rel="noopener"><span class="e">🔐</span><span><b>SRI en línea</b><small>Trámites con tu clave</small></span></a>
+  <section class="lugar" id="ubicacion">
+    <div class="wrap">
+      <h2>¿Dónde estamos?</h2>
+      <p><strong>ESPOCH, Riobamba</strong>Facultad de Administración de Empresas (FADE). Edificio azul de Contabilidad y Auditoría, planta baja, a la derecha al entrar.</p>
+      <div class="acciones"><a class="boton borde" href="https://www.google.com/maps/search/?api=1&amp;query=ESPOCH+Riobamba" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.6-7-11.2A7 7 0 0 1 19 9.8C19 15.4 12 21 12 21z"/><circle cx="12" cy="10" r="2.6"/></svg>Ver la ESPOCH en el mapa</a></div>
     </div>
   </section>
 
-  <section class="soon" id="pronto">
-    <h2 style="color:#8a6a00"><span class="n" style="background:var(--oro);color:var(--azul)">★</span>Próximamente</h2>
-    <p>Muy pronto podrás escribirnos por WhatsApp y encontrarás más recursos del NAF aquí.</p>
+  <section id="sri">
+    <div class="wrap">
+      <h2>Información oficial del SRI</h2>
+      <p class="sub">Enlaces directos a la página del Servicio de Rentas Internas.</p>
+      <div class="grupos"><div><h3>Para empezar</h3><ul class="links"><li><a href="https://www.sri.gob.ec/que-es-el-sri" target="_blank" rel="noopener"><span><b>¿Qué es el SRI?</b><small>Quiénes son y qué hacen</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.sri.gob.ec/registro-unico-de-contribuyentes-ruc" target="_blank" rel="noopener"><span><b>RUC</b><small>Registro Único de Contribuyentes</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.sri.gob.ec/rimpe" target="_blank" rel="noopener"><span><b>RIMPE</b><small>Régimen para emprendedores y negocios populares</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.sri.gob.ec/quiero-capacitarme" target="_blank" rel="noopener"><span><b>Capacitaciones del SRI</b><small>Cursos y talleres</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></div><div><h3>Impuestos</h3><ul class="links"><li><a href="https://www.sri.gob.ec/declaracion-de-impuestos-2017" target="_blank" rel="noopener"><span><b>¿Cómo declaro mis impuestos?</b><small>Paso a paso</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.sri.gob.ec/impuesto-renta" target="_blank" rel="noopener"><span><b>Impuesto a la Renta</b><small>Qué es y quién lo paga</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.sri.gob.ec/impuesto-al-valor-agregado-iva" target="_blank" rel="noopener"><span><b>IVA</b><small>Impuesto al Valor Agregado</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.sri.gob.ec/calendario-responsabilidades-tributarias" target="_blank" rel="noopener"><span><b>Calendario tributario</b><small>Fechas para declarar</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></div><div><h3>Facturas y trámites</h3><ul class="links"><li><a href="https://www.sri.gob.ec/facturacion-electronica" target="_blank" rel="noopener"><span><b>Facturación electrónica</b><small>Cómo emitir facturas</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://facturadorsri.sri.gob.ec/portal-facturadorsri-internet/pages/inicio.html" target="_blank" rel="noopener"><span><b>Facturador gratuito del SRI</b><small>Emite tus facturas en línea</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.sri.gob.ec/devoluciones-y-reintegro" target="_blank" rel="noopener"><span><b>Devoluciones</b><small>Devoluciones y reintegro</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://srienlinea.sri.gob.ec/sri-en-linea/inicio/NAT" target="_blank" rel="noopener"><span><b>SRI en línea</b><small>Trámites con tu clave</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></div></div>
+    </div>
+  </section>
+
+  <section class="pronto" id="pronto">
+    <div class="wrap">
+      <h2>Próximamente</h2>
+      <p>Muy pronto podrás escribirnos por WhatsApp y encontrarás más recursos del NAF aquí.</p>
+    </div>
   </section>
 </main>
 
 <footer>
-  <strong>NAF</strong> · Núcleo de Apoyo Contable y Fiscal · ESPOCH<br>
-  Los enlaces del SRI llevan a su página oficial (sri.gob.ec).
+  <div class="wrap"><strong>NAF</strong> · Núcleo de Apoyo Contable y Fiscal · ESPOCH<br>Los enlaces del SRI llevan a su página oficial (sri.gob.ec).</div>
 </footer>
 </body>
 </html>
